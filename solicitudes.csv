@@ -1,0 +1,26 @@
+id_registro,actividad,area,categoria,prioridad,estado,dias_gestion,horas_dedicadas,requiere_seguimiento
+TM001,Montar exhibición adicional de té en punta de góndola,Cadena Norte,Exhibición,Alta,Finalizada,3,4.5,No
+TM002,Corregir precio mal marcado en lineal de aromáticas,Cadena Norte,Precios,Alta,Finalizada,1,1.0,No
+TM003,Reportar agotado de referencia en tienda 12,Hipermercado Centro,Agotados,Alta,En proceso,5,2.0,Sí
+TM004,Instalar material POP de temporada navideña,Supermercado Sur,Material POP,Media,Pendiente,2,0.0,Sí
+TM005,Negociar espacio adicional en cabecera,Hipermercado Centro,Negociación,Alta,En proceso,12,6.0,Sí
+TM006,Activación de degustación fin de semana,Cadena Norte,Activación,Media,Finalizada,7,16.0,No
+TM007, revisar cumplimiento de planograma ,Supermercado Sur, exhibición ,media,en proceso,4,3.5,si
+TM008,Actualizar listado de precios en sistema de la cadena,Cadena Occidente,Precios,Media,Finalizada,2,1.5,No
+TM009,Gestionar devolución de producto averiado,Cadena Occidente,Agotados,Baja,Cancelada,6,1.0,No
+TM010,Capacitar mercaderistas en nuevo planograma,Cadena Norte,Exhibición,Media,Finalizada,5,8.0,No
+TM011,Solicitar pedido urgente por quiebre de inventario,Supermercado Sur,Agotados,Alta,Pendiente,1,0.5,Sí
+TM012,Diseñar cenefa para promoción 2x1,Cadena Occidente,Material POP,Baja,Finalizada,8,5.0,No
+TM013,Negociar fecha de evento promocional,Cadena Norte,Negociación,Media,Pendiente,9,2.0,Sí
+TM014,Retirar material POP vencido,Hipermercado Centro,Material POP,Baja,Finalizada,2,1.0,No
+TM015,Auditar precios de la competencia,Supermercado Sur,Precios,Media,En proceso,3,4.0,No
+TM016,Montar isla promocional en entrada de tienda,Hipermercado Centro,Exhibición,Alta,En proceso,6,7.5,Sí
+TM017,Coordinar impulsadora para lanzamiento,Cadena Occidente,Activación,Alta,Pendiente,4,1.5,Sí
+TM018,Revisar fechas de vencimiento en góndola,Cadena Norte,Agotados,Media,Finalizada,1,2.0,No
+TM019,Confirmar codificación de nueva referencia,Hipermercado Centro,Negociación,Alta,Aprobada,15,3.0,Sí
+TM020,Reponer exhibidor de piso dañado,Supermercado Sur,Material POP,Media,Cancelada,10,0.5,No
+TM021,Ajustar precio de oferta no aplicado en caja,Cadena Occidente,Precios,Alta,En proceso,2,1.5,Sí
+TM022,Medir resultado de activación del mes,Cadena Norte,Activación,Baja,Finalizada,4,3.0,No
+TM023,Solicitar espacio en folleto de la cadena,Hipermercado Centro,Negociación,Media,En proceso,11,2.5,NO
+TM024,Instalar rompetráfico en pasillo de bebidas calientes,Cadena Occidente,Material POP,Media,Finalizada,3,2.0,No
+TM025,Reportar exhibición retirada sin aviso,Supermercado Sur,Exhibición,Alta,Pendiente,2,0.5,Sí
