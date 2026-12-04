@@ -1,11 +1,11 @@
-# =============================================================================
+
 # Gestor de solicitudes de Trade Marketing - Canal Moderno
 # Proyecto Integrador Final - Python y Análisis de Datos (UNIMINUTO, 2026)
-# Célula: ____________________
-# Integrante 1 · Datos y estructura:      ____________________
-# Integrante 2 · Lógica y seguimiento:   ____________________
-# Integrante 3 · Análisis y visualización: __________________
-# Integrante 4 · Calidad e integración:  ____________________
+# Célula: Trade-Developers
+# Integrante 1 · Datos y estructura:      Jorge Velasquez
+# Integrante 2 · Lógica y seguimiento:   Diego Navarrete
+# Integrante 3 · Análisis y visualización: Vanesa Guerrero
+# Integrante 4 · Calidad e integración:  Sebastian Berrio
 #
 # Lee las solicitudes de ejecución en punto de venta desde un archivo CSV,
 # las organiza, valida su estado, calcula indicadores y genera un gráfico.
