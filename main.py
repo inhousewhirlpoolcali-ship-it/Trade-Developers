@@ -111,7 +111,6 @@ if len(ids_duplicados) > 0:
     print(f"ATENCIÓN: identificadores repetidos: {ids_duplicados}")
 
 # >>>>>>>>>> INTEGRANTE 2 · LÓGICA Y SEGUIMIENTO (menú) <<<<<<<<<<
-
 # RF-11 · Menú interactivo con while
 
 continuar = True
@@ -270,10 +269,8 @@ while continuar:
         plt.show()
         plt.close(figura)
 
-    # >>>>>>>>>> INTEGRANTE 2 · LÓGICA Y SEGUIMIENTO (consultas) <<<<<<<<<<
-    
-    # OPCIÓN 2 · Consulta por identificador (RF-10)
-  
+    # INTEGRANTE 2 · LÓGICA Y SEGUIMIENTO (consultas)
+        # OPCIÓN 2 · Consulta por identificador (RF-10)
     elif opcion == "2":
         buscado = input("Ingrese el ID de la solicitud (ej. TM005): ").strip().upper()
         encontrado = False
@@ -302,10 +299,8 @@ while continuar:
         elif not encontrado:
             print(f"No existe una solicitud con el ID '{buscado}'. Los IDs van de "
                   f"{registros[0]['id_registro']} a {registros[-1]['id_registro']}.")
-
     
     # OPCIÓN 3 · Solicitudes que requieren seguimiento (RF-15)
-    
     elif opcion == "3":
         print("\n--- SOLICITUDES ABIERTAS QUE REQUIEREN SEGUIMIENTO ---")
         print(f"{'ID':<7}{'Prioridad':<11}{'Estado':<12}{'Días':>5}  {'Semáforo':<13}Actividad")
@@ -320,15 +315,13 @@ while continuar:
             print("No hay solicitudes abiertas con seguimiento pendiente.")
         else:
             print(f"\nTotal: {contador} solicitudes requieren seguimiento.")
-
   
     # OPCIÓN 4 · Salir
- 
-    elif opcion == "4":
+     elif opcion == "4":
         continuar = False
         print("\nGracias por usar el gestor. ¡Hasta pronto!")
 
-    # >>> [Integrante 4 · Calidad: validación de opción no válida]
+    # Integrante 4 · Calidad: validación de opción no válida]
     # Opción no válida
     else:
         print(f"La opción '{opcion}' no es válida. Escriba un número del 1 al 4.")
