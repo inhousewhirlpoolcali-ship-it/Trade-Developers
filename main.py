@@ -10,16 +10,15 @@
 # Lee las solicitudes de ejecución en punto de venta desde un archivo CSV,
 # las organiza, valida su estado, calcula indicadores y genera un gráfico.
 # Ejecución:  python main.py   (desde la carpeta proyecto_final en VS Code)
-# =============================================================================
 
 # >>>>>>>>>> INTEGRANTE 1 · DATOS Y ESTRUCTURA <<<<<<<<<<
 import csv                          # Sesión 9: lectura del archivo CSV
 import statistics                   # Sesión 9: media y mediana
 import matplotlib.pyplot as plt     # Sesión 9: visualización
 
-# -----------------------------------------------------------------------------
+
 # Constantes del programa (tuplas: valores que no deben cambiar)
-# -----------------------------------------------------------------------------
+
 ARCHIVO_CSV = "solicitudes.csv"
 ARCHIVO_GRAFICO = "grafico_estados.png"
 ESTADOS_PERMITIDOS = ("Pendiente", "En proceso", "Finalizada", "Cancelada")
@@ -29,9 +28,9 @@ DIAS_LIMITE_ALTA = 5      # días máximos aceptados para una solicitud de prior
 LINEA = "=" * 70
 
 # >>>>>>>>>> INTEGRANTE 2 · LÓGICA Y SEGUIMIENTO <<<<<<<<<<
-# -----------------------------------------------------------------------------
+
 # RF-01 · Presentación
-# -----------------------------------------------------------------------------
+
 print(LINEA)
 print("  GESTOR DE SOLICITUDES DE TRADE MARKETING - CANAL MODERNO")
 print(LINEA)
@@ -42,9 +41,9 @@ print("  seguimiento y cuánto tiempo toma gestionarlas.")
 print(LINEA)
 
 # >>>>>>>>>> INTEGRANTE 1 · DATOS Y ESTRUCTURA (continuación) <<<<<<<<<<
-# -----------------------------------------------------------------------------
+
 # RF-02 a RF-06 · Lectura, organización, tipos, limpieza y validación
-# -----------------------------------------------------------------------------
+
 registros = []              # RF-03: lista de diccionarios
 ids_vistos = set()          # para detectar identificadores repetidos
 ids_duplicados = []
@@ -112,9 +111,9 @@ if len(ids_duplicados) > 0:
     print(f"ATENCIÓN: identificadores repetidos: {ids_duplicados}")
 
 # >>>>>>>>>> INTEGRANTE 2 · LÓGICA Y SEGUIMIENTO (menú) <<<<<<<<<<
-# -----------------------------------------------------------------------------
+
 # RF-11 · Menú interactivo con while
-# -----------------------------------------------------------------------------
+
 continuar = True
 while continuar:
     print("\n" + LINEA)
@@ -127,9 +126,9 @@ while continuar:
     opcion = input("Seleccione una opción (1-4): ").strip()
 
     # >>>>>>>>>> INTEGRANTE 3 · ANÁLISIS Y VISUALIZACIÓN <<<<<<<<<<
-    # =========================================================================
+  
     # OPCIÓN 1 · Resumen (RF-07, RF-08, RF-09, RF-12, RF-13)
-    # =========================================================================
+  
     if opcion == "1":
         # RF-07 · Frecuencias por estado (contadores en un diccionario)
         conteo_estados = {}
@@ -272,9 +271,9 @@ while continuar:
         plt.close(figura)
 
     # >>>>>>>>>> INTEGRANTE 2 · LÓGICA Y SEGUIMIENTO (consultas) <<<<<<<<<<
-    # =========================================================================
+    
     # OPCIÓN 2 · Consulta por identificador (RF-10)
-    # =========================================================================
+  
     elif opcion == "2":
         buscado = input("Ingrese el ID de la solicitud (ej. TM005): ").strip().upper()
         encontrado = False
@@ -304,9 +303,9 @@ while continuar:
             print(f"No existe una solicitud con el ID '{buscado}'. Los IDs van de "
                   f"{registros[0]['id_registro']} a {registros[-1]['id_registro']}.")
 
-    # =========================================================================
+    
     # OPCIÓN 3 · Solicitudes que requieren seguimiento (RF-15)
-    # =========================================================================
+    
     elif opcion == "3":
         print("\n--- SOLICITUDES ABIERTAS QUE REQUIEREN SEGUIMIENTO ---")
         print(f"{'ID':<7}{'Prioridad':<11}{'Estado':<12}{'Días':>5}  {'Semáforo':<13}Actividad")
@@ -322,9 +321,9 @@ while continuar:
         else:
             print(f"\nTotal: {contador} solicitudes requieren seguimiento.")
 
-    # =========================================================================
+  
     # OPCIÓN 4 · Salir
-    # =========================================================================
+ 
     elif opcion == "4":
         continuar = False
         print("\nGracias por usar el gestor. ¡Hasta pronto!")
